@@ -6,7 +6,7 @@ category: 科技人代謝情境
 date: 2026-12-09
 date_modified: 2026-12-09
 author: 王婷乙中醫師
-cover: /wang-tingyi-tcm/assets/uploads/sleep-loss-sweet-craving-cover.png
+cover: /wang-tingyi-tcm/assets/uploads/sleep-loss-sweet-craving-cover-v2.png
 published: true
 ---
 
